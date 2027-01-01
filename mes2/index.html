@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nuestro pequeño universo ✦</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Lora&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="cielo" aria-hidden="true"></div>
+
+    <main class="universo">
+
+        <a href="../index.html" class="volver">
+            ← Nuestra historia
+        </a>
+
+        <header>
+            <p class="fecha">01 · Enero · 2027</p>
+
+            <h1>Nuestro pequeño universo</h1>
+
+            <p class="subtitulo">
+                Entre tantas estrellas, qué suerte
+                haberte encontrado.
+            </p>
+        </header>
+
+        <section class="constelacion">
+
+            <div class="luna"></div>
+
+            <svg class="lineas"
+                 viewBox="0 0 100 100"
+                 preserveAspectRatio="none">
+
+                <polyline points="18,28 48,48 77,23 84,65 59,87 17,74 48,48"/>
+
+            </svg>
+
+            <div id="estrellas"></div>
+            <button id="sorpresa"
+            class="estrella-secreta"
+            aria-label="Descubrir la estrella secreta" hidden>
+            
+            <svg viewBox="0 0 100 100"
+            width="65"
+            height="65"
+            aria-hidden="true">
+            <path
+            d="M50 0
+               Q55 45 100 50
+               Q55 55 50 100
+               Q45 55 0 50
+               Q45 45 50 0Z"
+            fill="currentColor"/> 
+        </svg></button>
+
+        </section>
+
+        <p class="instruccion">
+             Cada estrella guarda un pedacito de nosotros.
+    Tócalas para descubrirlo.
+        </p>
+
+        <div class="progreso">
+
+            <div class="barra">
+                <div id="avance"></div>
+            </div>
+
+            <p id="contador">0 de 6 estrellas descubiertas</p>
+
+        </div>
+
+
+        <footer>
+            Hecho para Elena, con amor. ♡
+        </footer>
+
+    </main>
+
+    <!-- VENTANA DE RECUERDOS -->
+
+    <dialog id="ventana">
+
+        <div class="recuerdo">
+
+            <button id="cerrar" aria-label="Cerrar">×</button>
+
+            <span class="simbolo">✦</span>
+
+            <h2 id="tituloRecuerdo"></h2>
+
+            <img id="fotoRecuerdo" alt="Nuestro recuerdo" hidden>
+
+            <p id="textoRecuerdo"></p>
+            
+            <div id="reproductorSpotify" hidden></div>
+
+        </div>
+
+    </dialog>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
